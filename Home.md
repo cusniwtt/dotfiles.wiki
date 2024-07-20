@@ -1,16 +1,15 @@
-Welcome to the dot-cheat-sheet wiki!
----
-Cheat Sheet about Data Science/Data Engineer stuff with MacOS(zsh), Linux(bash), and a little bit Windows(ps)
+# Welcome to the dot-cheat-sheet wiki!
+Guides about initializing for everything stuff with MacOS and Linux.
 
-<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
-## Table of Contents
-- [Cool apps and dot-file config](#dot-cheat-sheet)
-  * [Windows (Powershell)](#windows-powershell)
-  * [Linux (Bash or Zsh)](#linux-bash-or-zsh)
-  * [MacOS (Zsh)](#macos-zsh)
-- [PostgreSQL](./markdown/postgres.md)
-  * [Login (Require)](./markdown/postgres.md/#login-require)
-  * [Postgres Command](./markdown/postgres.md/#postgres-command)
-  * [User / Role](./markdown/postgres.md/#user--role)
+## MacOS
+MacOS not have package manager out of the box like linux. We will use [Homebrew](https://brew.sh/) as package manager.
+1. Install Homebrew
+```bash
+# Install with one line command
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-<!-- TOC end -->
+# Test it.
+brew list
+```
+
+
